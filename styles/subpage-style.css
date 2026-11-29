@@ -1,0 +1,45 @@
+
+
+.img-div-mercury {
+    width: 200px;
+    aspect-ratio: 1;
+    background-image: url(../images/mercury-normal.png);
+    background-size: cover;
+    background-position: center;
+}
+.img-div-mercury:hover {
+    background-image: url(../images/mercury-squint.png);
+}
+
+.img-div-venus {
+    width: 200px;
+    aspect-ratio: 1;
+    background-image: url(../images/venus-normal.png);
+    background-size: cover;
+    background-position: center;
+}
+.img-div-venus:hover {
+    background-image: url(../images/venus-squint.png);
+}
+
+.img-div-earth {
+    width: 200px;
+    aspect-ratio: 1;
+    background-image: url(../images/earth-normal.png);
+    background-size: cover;
+    background-position: center;
+}
+.img-div-earth:hover {
+    background-image: url(../images/earth-squint.png);
+}
+
+.img-div-mars {
+    width: 200px;
+    aspect-ratio: 1;
+    background-image: url(../images/mars-normal.png);
+    background-size: cover;
+    background-position: center;
+}
+.img-div-mars:hover {
+    background-image: url(../images/mars-squint.png);
+}
