@@ -1,5 +1,9 @@
 body{
     main{
+        h1{
+            /* yeah, all of them */
+            text-align: center;
+        }
         .SolarSystem{
             background-image: url(../images/Solar_System.jpg);
             height: max-content;
@@ -12,18 +16,17 @@ body{
                 margin: 0;
             }
         }
-        h1{
-            text-align: center;
-        }
         .BP{
+            /* Boarding Pass */
             display: grid;
             grid-template-columns: auto auto;
             justify-content: center;
             align-items: center;
             gap: 32px;
             margin-top: 50px;
-            
+
             .ticket {
+                /* Boarding Ticket */
                 position: relative;
                 margin: 0;
                 zoom:1.5;
@@ -66,7 +69,6 @@ body{
                 width: 100px;
                 height: 120px;
             }
-            
             .info {
                 position: absolute;
                 left: 155px;
@@ -101,6 +103,7 @@ body{
             }
 
             .buy {
+                /* Buy ticket today button */
                 justify-self: start;
                 background: #9bd6f5;
                 color: #1f3a60;
