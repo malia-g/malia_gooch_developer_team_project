@@ -1,0 +1,128 @@
+body{
+    main{
+        .SolarSystem{
+            background-image: url(../images/Solar_System.jpg);
+            height: max-content;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            height: 500px;
+            h1{
+                margin: 0;
+            }
+        }
+        h1{
+            text-align: center;
+        }
+        .BP{
+            display: grid;
+            grid-template-columns: auto auto;
+            justify-content: center;
+            align-items: center;
+            gap: 32px;
+            margin-top: 50px;
+            
+            .ticket {
+                position: relative;
+                margin: 0;
+                zoom:1.5;
+                width: 475px;
+                height: 198px;
+                border-radius: 18px;
+                background: linear-gradient(
+                    to bottom,
+                    #e04545 0 32px,
+                    #e6e9ed 32px 166px,
+                    #e04545 166px 100%
+                    );
+                -webkit-mask-image:
+                radial-gradient(circle 31px at calc(100% + 3px) 98px, transparent 30.5px, #000 31px),
+                radial-gradient(circle 10px at 359px 0, transparent 9.5px, #000 10px),
+                radial-gradient(circle 10px at 359px 100%, transparent 9.5px, #000 10px);
+                -webkit-mask-composite: source-in;
+                mask-image:
+                radial-gradient(circle 31px at calc(100% + 3px) 98px, transparent 30.5px, #000 31px),
+                radial-gradient(circle 10px at 359px 0, transparent 9.5px, #000 10px),
+                radial-gradient(circle 10px at 359px 100%, transparent 9.5px, #000 10px);
+                mask-composite: intersect;
+            }
+            .perforation {
+                position: absolute;
+                left: 357px;
+                top: 16px;
+                width: 4px;
+                height: 166px;
+                background: repeating-linear-gradient(
+                    to bottom,
+                    #d3d8de 0 18px,
+                    transparent 18px 30px
+                );
+            }   
+            .rocket {
+                position: absolute;
+                left: 40px;
+                top: 36px;
+                width: 100px;
+                height: 120px;
+            }
+            
+            .info {
+                position: absolute;
+                left: 155px;
+                top: 36px;
+                margin: 0;
+                padding: 0;
+                list-style: none;
+            }
+            .info li {
+                height: 30px;
+            }
+            .info .label {
+                display: block;
+                font-size: 9px;
+                line-height: 12px;
+                letter-spacing: 0.8px;
+                text-transform: uppercase;
+                color: #8a929c;
+            }
+            .info .value {
+                display: block;
+                font-size: 14px;
+                line-height: 18px;
+                font-weight: bold;
+                color: #1f3a60;
+            }
+            .stub-squares span {
+                position: absolute;
+                width: 11px;
+                height: 14px;
+                background: #b3b3b3;
+            }
+
+            .buy {
+                justify-self: start;
+                background: #9bd6f5;
+                color: #1f3a60;
+                border: none;
+                border-radius: 12px;
+                padding: 16px 32px;
+                font-size: 18px;
+                font-weight: bold;
+                cursor: pointer;
+                transition: background 0.15s, transform 0.15s;
+            }
+            .buy:hover {
+                background: #bde6fa;
+            }
+            .buy:active {
+                transform: scale(0.97);
+            }
+            .buy:focus-visible {
+                outline: 3px solid #fff;
+                outline-offset: 3px;
+            }
+        }
+
+    }
+}

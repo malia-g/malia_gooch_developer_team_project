@@ -4,25 +4,64 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Solar Explorer</title>
+    <link rel="stylesheet" href="styles/header-footer.css">
+    <link rel="stylesheet" href="styles/main_page.css">
 </head>
 <body>
+    <div class="sparkles" aria-hidden="true">
+        <span style="left:8%;  top:12%; --s:22px"></span>
+        <span style="left:90%; top:30%; --s:16px; animation-delay:1s"></span>
+        <span style="left:15%; top:70%; --s:14px; animation-delay:2s"></span>
+        <span style="left:80%; top:85%; --s:20px; animation-delay:.5s"></span>
+    </div>
     <Header>
         <Nav>
             <a href="index.html"><img src="images/logo.png" alt="Solar Explorer"></a>
-            <a href="index.html">Homepage</a>
-            <a href="dogcheck.html">About</a>
+            <a href="index.html"><b>Homepage</b></a>
+            <a href="dogcheck.html"><b>About</b></a>
         </Nav>
     </Header>
     <main>
-        <h1>Our Solar System</h1>
-        <img src="images/Solar_System.jpg" alt="The Solar System">
+        <div class="SolarSystem">
+            <h1>Our Solar System</h1>
+        </div>
         <h1>Boarding Pass</h1>
-        <p>Date: <b>Today!</b></p>
-        <p>Seat Number: 32B</p>
-        <p>Traveling From: Earth</p>
-        <p>Traveling to: Our Neighboring planets</p>
-        <img src="images/astronaut.png" alt="Astronaut">
-        <h1>Where will you travel?</h1>
+        <div class="BP">
+            <div class="ticket">
+                <svg class="rocket" viewBox="100 96 100 120" aria-hidden="true">
+                    <path d="M138 180 L147 208 L156 180 Z" fill="#e04545"/>
+                    <path d="M127 148 L108 182 L128 174 Z" fill="#1f3a60"/>
+                    <path d="M167 148 L186 182 L166 174 Z" fill="#1f3a60"/>
+                    <path d="M147 102 C170 120 174 146 169 172 L125 172 C120 146 124 120 147 102 Z" fill="#1f3a60"/>
+                    <rect x="135" y="170" width="24" height="10" rx="3" fill="#1f3a60"/>
+                    <circle cx="147" cy="138" r="13" fill="#e6e9ed"/>
+                    <circle cx="147" cy="138" r="8" fill="#1f3a60"/>
+                    <circle cx="144" cy="135" r="2.5" fill="#e6e9ed"/>
+                </svg>
+                
+                <ul class="info">
+                    <li><span class="label">Date</span><span class="value">Today!</span></li>
+                    <li><span class="label">Seat Number</span><span class="value">32B</span></li>
+                    <li><span class="label">Traveling From</span><span class="value">Earth</span></li>
+                    <li><span class="label">Traveling to</span><span class="value">Our Neighboring planets</span></li>
+                </ul>
+                
+                <div class="perforation"></div>
+                
+                <div class="stub-squares" aria-hidden="true">
+                    <span style="left:387px; top:51px"></span>
+                    <span style="left:387px; top:80px"></span>
+                    <span style="left:387px; top:108px"></span>
+                    <span style="left:411px; top:108px"></span>
+                    <span style="left:387px; top:133px"></span>
+                    <span style="left:411px; top:133px"></span>
+                </div>
+            </div>
+            <button class="buy">Buy tickets today!</button>
+        </div>
+            
+            <img src="images/astronaut.png" alt="Astronaut">
+            <h1>Where will you travel?</h1>
         <p><a href="subpage.html">The Inner Planets</a></p>
         <img src="images/spaceship.png" alt="Spaceship">
     </main>
